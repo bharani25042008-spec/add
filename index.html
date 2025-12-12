@@ -1,0 +1,47 @@
+<html>
+<head>
+    <title>community feedback portal</title>
+    <style>
+        body {
+            border: solid;
+            border-radius: 10px;
+            border-color: blanchedalmond;
+            background-color: yellow; 
+        }
+
+        form {
+            margin-top: 50px;
+        }
+    </style>
+    <script>
+        function validateForm() {
+  
+            var feedback = document.getElementById("feedback").value;
+        
+            if (feedback.trim() == "") {
+                alert("Feedback cannot be empty!");
+                return false; 
+            }
+            return true;
+        }
+    </script>
+</head>
+<body>
+    <center>
+        
+        <form id="feedbackForm" onsubmit="return validateForm()">
+            <label>Enter the name:</label>
+            <input type="text" required placeholder="enter the name">
+            <br>
+            <label>Enter the email:</label>
+            <input type="email" required placeholder="enter the email">
+            <br><br>
+            <label>Enter your feedback:</label>
+            <br>
+            <textarea id="feedback" rows="10" cols="50"></textarea>
+            <br><br>
+            <input type="submit" value="Submit Feedback">
+        </form>
+    </center>
+</body>
+</html>
